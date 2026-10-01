@@ -1,0 +1,11 @@
+{
+  "_comment": "LinkedIn changes its DOM without notice. If scraping starts returning 0 results, inspect the page and update these selectors before touching linkedinService.js.",
+  "loginUsername": "#username",
+  "loginPassword": "#password",
+  "loginSubmit": "button[type='submit']",
+  "postCard": "div[data-urn], div.feed-shared-update-v2",
+  "cardFallbacks": [
+    "div.update-components-actor",
+    "li.reusable-search__result-container"
+  ]
+}

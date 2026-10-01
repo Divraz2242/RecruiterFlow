@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build & Output
+dist/
+**/dist/
+client/dist/
+
+# Logs & Temporary Files
+logs/
+*.log
+**/logs/
+generated/
+**/generated/
+server/generated/
+server/session.json
+.DS_Store
+
+# Environment Configurations
+.env
+**/ .env
+server/.env
+
+# Uploads (Keep .gitkeep only)
+server/uploads/*
+!server/uploads/.gitkeep
+uploads/*
+!uploads/.gitkeep
